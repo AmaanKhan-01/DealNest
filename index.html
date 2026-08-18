@@ -1,98 +1,132 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>DealNest — Smart Deals</title>
-<meta name="description" content="Find trending products, compare deals and shop through trusted affiliate links.">
-<link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DealNest — Smart Deals</title>
+  <meta name="description"
+    content="DealNest helps you discover useful products and current deals. Some links may be affiliate links.">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="DealNest — Smart Deals">
+  <meta property="og:description" content="Discover useful products and hand-picked deals on DealNest.">
+  <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-<header class="header">
-  <div class="container nav">
-    <a class="logo" href="#">Deal<span>Nest</span></a>
-    <nav>
-      <a href="#deals">Deals</a>
-      <a href="#categories">Categories</a>
-      <a href="#how">How it works</a>
-    </nav>
-    <a class="wa" id="waTop" href="#" target="_blank">WhatsApp</a>
-  </div>
-</header>
-
-<main>
-<section class="hero">
-  <div class="container">
-    <div class="hero-copy">
-      <span class="pill">🔥 Updated Deals</span>
-      <h1>Find the <span>right products</span> at better prices.</h1>
-      <p>Search, filter and discover hand-picked products. Tap a deal to check the latest price.</p>
-      <div class="search-wrap">
-        <span>⌕</span>
-        <input id="search" type="search" placeholder="Search headphones, keyboard, shoes...">
-      </div>
-      <div class="hero-actions">
-        <a class="btn primary" href="#deals">Explore Deals</a>
-        <a class="btn ghost" href="#categories">Browse Categories</a>
-      </div>
+  <header class="header">
+    <div class="container nav">
+      <a class="logo" href="#">Deal<span>Nest</span></a>
+      <nav>
+        <a href="#deals">Deals</a>
+        <a href="#categories">Categories</a>
+        <a href="#how">How it works</a>
+      </nav>
+      <a class="wa" id="waTop" href="#" target="_blank">WhatsApp</a>
     </div>
-  </div>
-</section>
+  </header>
 
-<section id="categories" class="section">
-<div class="container">
-  <div class="section-title"><div><small>EXPLORE</small><h2>Shop by category</h2></div></div>
-  <div class="categories" id="categoriesList">
-    <button data-category="All" class="cat active">✨ All</button>
-    <button data-category="Electronics" class="cat">📱 Electronics</button>
-    <button data-category="Tech" class="cat">💻 Tech</button>
-    <button data-category="Lifestyle" class="cat">🎒 Lifestyle</button>
-    <button data-category="Home" class="cat">🏠 Home</button>
-    <button data-category="Trending" class="cat">🔥 Trending</button>
-  </div>
-</div>
-</section>
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="hero-copy">
+          <span class="pill">🔥 Updated Deals</span>
+          <h1>Find the <span>right products</span> at better prices.</h1>
+          <p>Search, filter and discover hand-picked products. Tap a deal to check the latest price.</p>
+          <div class="search-wrap">
+            <span>⌕</span>
+            <input id="search" type="search" placeholder="Search headphones, keyboard, shoes...">
+          </div>
+          <div class="hero-actions">
+            <a class="btn primary" href="#deals">Explore Deals</a>
+            <a class="btn ghost" href="#categories">Browse Categories</a>
+          </div>
+        </div>
+      </div>
+    </section>
 
-<section id="deals" class="section deals">
-<div class="container">
-  <div class="section-title row">
-    <div><small>HAND-PICKED</small><h2>Today's deals</h2></div>
-    <span id="count" class="count"></span>
-  </div>
-  <div id="products" class="products"></div>
-  <div id="empty" class="empty hidden">
-    <div>🔎</div><h3>No products found</h3><p>Try another search or category.</p>
-  </div>
-</div>
-</section>
+    <section id="categories" class="section">
+      <div class="container">
+        <div class="section-title">
+          <div><small>EXPLORE</small>
+            <h2>Shop by category</h2>
+          </div>
+        </div>
+        <div class="categories" id="categoriesList">
+          <button data-category="All" class="cat active">✨ All</button>
+          <button data-category="Electronics" class="cat">📱 Electronics</button>
+          <button data-category="Tech" class="cat">💻 Tech</button>
+          <button data-category="Lifestyle" class="cat">🎒 Lifestyle</button>
+          <button data-category="Home" class="cat">🏠 Home</button>
+          <button data-category="Trending" class="cat">🔥 Trending</button>
+        </div>
+      </div>
+    </section>
 
-<section id="how" class="section">
-<div class="container">
-  <div class="section-title"><div><small>SIMPLE</small><h2>How it works</h2></div></div>
-  <div class="steps">
-    <div><b>1</b><h3>Find a product</h3><p>Search or choose a category.</p></div>
-    <div><b>2</b><h3>Open the deal</h3><p>Click View Deal to visit the seller.</p></div>
-    <div><b>3</b><h3>Buy if you like it</h3><p>We may earn a commission from eligible purchases.</p></div>
-  </div>
-</div>
-</section>
+    <section id="deals" class="section deals">
+      <div class="container">
+        <div class="section-title row">
+          <div><small>HAND-PICKED</small>
+            <h2>Today's deals</h2>
+          </div>
+          <span id="count" class="count"></span>
+        </div>
+        <div id="products" class="products"></div>
+        <div id="empty" class="empty hidden">
+          <div>🔎</div>
+          <h3>No products found</h3>
+          <p>Try another search or category.</p>
+        </div>
+      </div>
+    </section>
 
-<section class="section">
-<div class="container newsletter">
-  <div><small>DEAL ALERTS</small><h2>Get new deals on WhatsApp</h2><p>Join the channel so you don't miss useful offers.</p></div>
-  <a id="waBottom" class="btn primary" href="#" target="_blank">Join WhatsApp</a>
-</div>
-</section>
-</main>
+    <section id="how" class="section">
+      <div class="container">
+        <div class="section-title">
+          <div><small>SIMPLE</small>
+            <h2>How it works</h2>
+          </div>
+        </div>
+        <div class="steps">
+          <div><b>1</b>
+            <h3>Find a product</h3>
+            <p>Search or choose a category.</p>
+          </div>
+          <div><b>2</b>
+            <h3>Open the deal</h3>
+            <p>Click View Deal to visit the seller.</p>
+          </div>
+          <div><b>3</b>
+            <h3>Buy if you like it</h3>
+            <p>We may earn a commission from eligible purchases.</p>
+          </div>
+        </div>
+      </div>
+    </section>
 
-<footer>
-<div class="container footer">
-  <div><strong>Deal<span>Nest</span></strong><p>Smart product recommendations.</p></div>
-  <div class="footer-links"><a href="#">Privacy</a><a href="#">Affiliate Disclosure</a><a href="#">Contact</a></div>
-</div>
-<div class="copyright">© 2026 DealNest. Some links may be affiliate links.</div>
-</footer>
+    <section class="section">
+      <div class="container newsletter">
+        <div><small>DEAL ALERTS</small>
+          <h2>Get new deals on WhatsApp</h2>
+          <p>Join the channel so you don't miss useful offers.</p>
+        </div>
+        <a id="waBottom" class="btn primary" href="#" target="_blank">Join WhatsApp</a>
+      </div>
+    </section>
+  </main>
 
-<script src="script.js"></script>
+  <footer>
+    <div class="container footer">
+      <div><strong>Deal<span>Nest</span></strong>
+        <p>Smart product recommendations.</p>
+      </div>
+      <div class="footer-links"><a href="#">Privacy</a><a href="#">Affiliate Disclosure</a><a href="#">Contact</a></div>
+    </div>
+    <div class="copyright">© 2026 DealNest. Some links may be affiliate links. Prices and availability can change on the
+      retailer website.</div>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
+
 </html>
